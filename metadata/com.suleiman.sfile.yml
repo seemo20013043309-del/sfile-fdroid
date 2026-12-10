@@ -1,0 +1,23 @@
+AuthorName: Suleiman
+AuthorEmail: ''
+Categories:
+- System
+CurrentVersionCode: 11
+IssueTracker: https://github.com/seemo20013043309-del/sfile/issues
+License: MIT
+Name: Sfile
+SourceCode: https://github.com/seemo20013043309-del/sfile
+Summary: Fast file manager with FTP, SFTP, SMB and WebDAV support
+Description: |-
+    Sfile is a fast, modern Android file manager.
+
+    * Browse, copy, move, rename, delete and share files, with multi-select, search, sorting and grid or list views
+    * Remote storage: FTP, SFTP, SMB2/3 and WebDAV — browse, download, upload, rename and delete with progress and cancellation
+    * LAN discovery of network shares; access this phone from a PC over Wi-Fi with a token-protected read-only share
+    * Storage Analyzer: category breakdown, largest files and folders, duplicate candidates, empty folders and old files
+    * Recycle Bin with restore and confirmed permanent deletion
+    * Encrypted storage of remote credentials (Android Keystore)
+    * Light and dark themes, accent colors, archive reading (zip, tar.gz, 7z, rar)
+
+    Upstream repo: https://github.com/seemo20013043309-del/sfile
+WebSite: ''
