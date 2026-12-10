@@ -1,0 +1,7 @@
+*
+!.gitignore
+!README-pages.md
+!fdroid/
+!fdroid/repo/
+!fdroid/repo/**
+fdroid/repo/status/
