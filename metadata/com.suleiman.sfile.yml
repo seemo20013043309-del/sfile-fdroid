@@ -2,7 +2,7 @@ AuthorName: Suleiman
 AuthorEmail: ''
 Categories:
 - System
-CurrentVersionCode: 11
+CurrentVersionCode: 12
 IssueTracker: https://github.com/seemo20013043309-del/sfile/issues
 License: MIT
 Name: Sfile
@@ -17,7 +17,8 @@ Description: |-
     * Storage Analyzer: category breakdown, largest files and folders, duplicate candidates, empty folders and old files
     * Recycle Bin with restore and confirmed permanent deletion
     * Encrypted storage of remote credentials (Android Keystore)
-    * Light and dark themes, accent colors, archive reading (zip, tar.gz, 7z, rar)
+    * Full archive engine: create 7z, zip, tar, tar.gz, tar.bz2 and tar.xz archives with compression levels, split volumes (.001/.002/...) and AES-256 password encryption (7z)
+    * Extract archives with password prompts and split-volume merging
 
     Upstream repo: https://github.com/seemo20013043309-del/sfile
 WebSite: ''
