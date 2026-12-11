@@ -2,7 +2,7 @@ AuthorName: Suleiman
 AuthorEmail: ''
 Categories:
 - System
-CurrentVersionCode: 12
+CurrentVersionCode: 13
 IssueTracker: https://github.com/seemo20013043309-del/sfile/issues
 License: MIT
 Name: Sfile
@@ -18,7 +18,7 @@ Description: |-
     * Recycle Bin with restore and confirmed permanent deletion
     * Encrypted storage of remote credentials (Android Keystore)
     * Full archive engine: create 7z, zip, tar, tar.gz, tar.bz2 and tar.xz archives with compression levels, split volumes (.001/.002/...) and AES-256 password encryption (7z)
-    * Extract archives with password prompts and split-volume merging
+    * Extract archives with password prompts and split-volume merging: cpio, ar/deb, arj, lzma, lz4, snappy, z and more, plus encrypted ZIP (ZipCrypto and WinZip AES)
 
     Upstream repo: https://github.com/seemo20013043309-del/sfile
 WebSite: ''
